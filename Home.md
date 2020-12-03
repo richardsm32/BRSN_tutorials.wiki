@@ -1,24 +1,33 @@
-# Intro to Linux Tutorial
+# Introduction to Linux Tutorial
+
+## Preparation
 
 Prerequisite(s):
 - Shell environment (WSL, Biocluster)
 
 Objectives:
-- What is Linux? Bash?
-- Learn basic command line functions
+- Learn some background information about Linux
+- Define some key terms about Linux and the command line interface (cli)
+- Learn some basic command line functions
 
-### Commands covered in this session
+Commands covered in this session
 - `pwd`, `cd`, `mkdir`, `ls`, `rm`, `mv`
-- info can be accessed within a terminal by using 
+- information about these commands can be accessed within a terminal by using 
 ```bash
 man <command_name>
 ```
 - official documentation at [manual-pages](https://www.kernel.org/doc/man-pages/)
 
+## Quick history of Linux
+<details>
+    <summary>Click to expand</summary>
+        
+</details>
 
 ## `pwd` & `ls`
 - **`pwd` - print name of current/working directory**
     - present working directory
+    - try each of the following
 ```bash
 pwd
 PWD
@@ -49,16 +58,15 @@ cd etc
 - any errors?
 - relative vs absolute paths
 - '~' refers to /home/USERNAME/
-- to find username use
-```bash
-whoami
-```
-### exercise
-- navigate to a system folder called "apt" using the commands from this session
-- this will require manually searching through system directories, please do not change anything!
+- to find username use `whoami`
+
+## Exercise 1
+- find a system folder called "apt" using the commands from this session
+- exploration only, do not modify anything
+
 <details>
     <summary>Click here for the solution</summary>
         - cd /usr/lib/apt
 </details>
 
-- use `clear` to clear your shell
+- use `clear` to clear your terminal
