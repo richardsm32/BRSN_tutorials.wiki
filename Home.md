@@ -54,9 +54,10 @@ cd etc
 whoami
 ```
 ### exercise
-- navigate to a system folder called "apt"
+- navigate to a system folder called "apt" using the commands from this session
+- this will require manually searching through system directories, please do not change anything!
 <details>
-    <summary>CHALLENGE</summary>
+    <summary>Click here for the solution</summary>
         - cd /usr/lib/apt
 </details>
 
