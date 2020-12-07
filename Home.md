@@ -18,11 +18,17 @@ man <command_name>
 ```
 - official documentation at [manual-pages](https://www.kernel.org/doc/man-pages/)
 
-## Quick history of Linux
+---
+## Introduction
+
+### Quick history of Linux
 <details>
     <summary>Click to expand</summary>
         
 </details>
+
+---
+## Instruction
 
 ## `pwd` & `ls`
 - **`pwd` - print name of current/working directory**
@@ -54,12 +60,8 @@ cd etc
 cd
 cd etc
 ```
-**Discussion**
-- any errors?
-- relative vs absolute paths
-- '~' refers to /home/USERNAME/
-- to find username use `whoami`
 
+---
 ## Exercise 1
 - find a system folder called "apt" using the commands from this session
 - exploration only, do not modify anything
@@ -68,5 +70,12 @@ cd etc
     <summary>Click here for the solution</summary>
         - cd /usr/lib/apt
 </details>
+
+---
+## Discussion
+- any errors?
+- relative vs absolute paths
+- '~' refers to /home/USERNAME/
+- to find username use `whoami`
 
 - use `clear` to clear your terminal
