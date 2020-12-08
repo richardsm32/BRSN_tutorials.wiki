@@ -18,7 +18,8 @@ man <command_name>
 ```
 - official documentation at [manual-pages](https://www.kernel.org/doc/man-pages/)
 
-===
+
+---
 ## Introduction
 
 ### Quick history of Linux
@@ -26,6 +27,7 @@ man <command_name>
     <summary>Click to expand</summary>
         
 </details>
+
 
 ---
 ## Instruction
@@ -61,6 +63,7 @@ cd
 cd etc
 ```
 
+
 ---
 ## Exercise 1
 - find a system folder called "apt" using the commands from this session
@@ -70,6 +73,7 @@ cd etc
     <summary>Click here for the solution</summary>
         - cd /usr/lib/apt
 </details>
+
 
 ---
 ## Discussion
