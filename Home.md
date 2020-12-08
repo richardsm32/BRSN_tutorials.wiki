@@ -18,7 +18,7 @@ man <command_name>
 ```
 - official documentation at [manual-pages](https://www.kernel.org/doc/man-pages/)
 
----
+===
 ## Introduction
 
 ### Quick history of Linux
