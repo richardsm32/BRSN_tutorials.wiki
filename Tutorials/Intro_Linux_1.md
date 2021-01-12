@@ -2,12 +2,17 @@
 
 WIP Notes
 - search EDIT inside the doc to highlight questions or comments. File issues with gitlab to discuss them.
-- Need to implement a numbering system for sections
-    - especially for exercises and discussion
 
-EDIT - is it excessive to number each subsection?
+EDIT 
+    - is it excessive to number each subsection?
+    - need to include navigation (using tab, up arrow)
+    - also include copy/paste
+    - other simple commands? cal, date
+    - include exit at end of tutorial
 
-## 1. Overview
+
+
+# 1. Overview
 
 1.1 Prerequisite(s):
 - Shell environment (WSL, Biocluster)
@@ -32,9 +37,9 @@ man <command_name>
 1.4 Questions?
 
 ---
-## 2. Introduction
+# 2. Introduction
 
-### 2.1 Quick history of Linux
+## 2.1 Quick history of Linux
 <details>
     <summary>Click to expand</summary>
         <p>Linux comes from an early operating system called Unix. Users would connect to multi-user mainframe computers by display and keyboard only. Text is very light-weight compared to graphic user interfaces (GUI). Interacting with an operating system above the computer components was a "shell".</p>
@@ -46,7 +51,7 @@ man <command_name>
 Questions?
 
 ---
-### 2.2 Definitions
+## 2.2 Definitions
 
 EDIT - should this be collapsed??
 
@@ -65,7 +70,6 @@ NOTE: some organizations use terms more specifically, these are the general defi
 - Ubuntu
     - a popular Linux distribution (distro) based on Debian (another distro)
     - widely used and considered to be very user friendly
-
 - terminal
     - used synonymously with shell
     - can also refer to the physical hardware used to interface with the OS
@@ -76,13 +80,16 @@ NOTE: some organizations use terms more specifically, these are the general defi
         - name of the computer
         - current directory (folder)
         - usually ends with $
+- GUI (pronounced Gooey)
+    - graphical user interface 
+
 
 2.3 Questions??
 
 <br />
 
 ---
-## 3.0 Instruction
+# 3.0 Instruction
 
 In a Ubuntu desktop environment, you can use the "Terminal" application for the CLI. Alternatively you can use **Ctrl-Alt-T**. 
 
@@ -128,7 +135,7 @@ pwd -h
 <br />
 
 ---
-## Exercise 1
+## 3.3 Exercise 1
 - Try the following commands (use pwd to see where you are at any point, or look at the promp)
 
 ```bash
@@ -147,7 +154,7 @@ cd etc
 
 - note that using paths like `home` or `etc` only works if they are a subdirectory of your current directory, otherwise a full or absolute path must be used
 
-## Challenge
+## 3.4 Challenge
 - find a system folder called "apt" using the commands from this session
 - exploration only, do not modify anything
 
@@ -158,7 +165,7 @@ cd etc
 <br/>
 
 --- 
-## Discussion
+## 3.5 Discussion
 - any errors?
 - relative vs absolute paths
 - '~' refers to /home/USERNAME/
