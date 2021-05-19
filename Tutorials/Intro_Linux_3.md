@@ -64,6 +64,37 @@ whatis <command_name> # only one line summary
 
 ## 3.0 Instruction
 
+### 3.4 `rmdir`
+
+- **`rmdir` - remove empty directories**
+- A simple version of rm for directories - checks if they are empty, if so then deletes
+- As always, worth looking at the help text `rmdir --help`
+  - `-p` and `-v` are useful options once again
+
+Try the commands
+
+```bash
+cd
+mkdir -pv emptydir/emptydirs{1..7}
+ls
+rmdir -pv emptydir
+rmdir -pv --ignore-fail-on-non-empty emptydir # no directories are deleted
+```
+
+- The option --ignore-fail-on-non-empty just ignores the failure error, it does not delete the directories
+- Ignoring this warning could be useful when running a script or attempting to delete a large number of directories at once
+- An actual way to do this is:
+
+```bash
+mkdir -pv emptydir/emptydir{1..10}
+rmdir -v emptydir/* emptydir
+```
+
+- By removing the subdirectories first we ensure that the parent `emptydir` is empty when rmdir executes on it
+- An alternative method is to use `rm -r` as we saw in the previous section
+
+<br>
+
 ### 3.1 `mv`
 
 - **`mv` - move and/or rename files**
@@ -349,7 +380,6 @@ echo \\
 - How can you tell if someone uses Linux? - Oh don't worry about it they'll tell you themselves!
 - Linux and other computer tech often have little easter eggs and jokes - programmers do not take things too seriously
   - sl
-  - fortune
   - cowsay
   - apt moo
 
