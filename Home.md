@@ -1,24 +1,3 @@
-# Introduction to Linux
-
-Note: This README document is copied to the "Home" page in the wiki
-
-- This repository contains `Introduction to Linux` in 4 parts
-- These are designed to be completed in 1 hour workshop sessions
-  - There are also optional materials for practice and enrichment
-- They can also be completed outside of workshops at your own pace
-
-<br>
-
-- This workshop is a result of feedback from our Bioinformatic Conference 2020
-  - User interest in learning how to use Linux and bioinformatics tools is high, but one session during the conference was too short
-  - This workshop and other future workshops will act as longstanding resources to build bioinformatics skills across AAFC
-  - This workshop and training material will be **iteratively developed**
-    - Starting with something is much better than nothing, and with time, expertise, and user feedback this workshop will continuously improve
-    - User feedback is collected after workshop sessions, but you can contribute ideas by filing an **Issue** in the main repository
-- To view the most recent material it is recommended to use the `Wiki` panel on the left of the page
-  
-  <br>
-
-- The wiki will host the most current material, with previous and in-development work occuring in the main repository
-- These materials are intended to support AAFC staff in bioinformatics research at various skill levels
-- They are a supplement to other available resources - see [BRSN Resource Overview](https://collab.agr.gc.ca/co/BRS-SRB/SitePages/Resource%20Overview.aspx)
+- This Wiki was previously used as a mirror of the markdown files for Introduction to Linux
+  - To reduce complexity with new tutorials currently in development - all files will now reside in the main repository
+  - These files will have improved linking and navigation to give a more wiki-style usage
